@@ -16,7 +16,7 @@ desde então.
   páginas as obras fora de Vereta-Nahoum (aviso `\todoaiflag` reposto); "(fonte)" do
   empreendedorismo como ideologia segue sem fonte.
 - Erro de compilação **anterior** a esta sessão: cap. 4, linha 1339 ("Too many }'s" num
-  `\aiflag`; causa não investigada). O PDF sai com `latexmk -f`, mas o erro precisa ser corrigido.
+  `\aiflag`; causa não investigada). O PDF sai com `latexmk -f`, mas o erro precisa ser corrigido. **Resolvido em 2026-11-28 (commit `504853c`; ver `handoff_2026-11-28.md`).**
 
 **Skill `revisao-academica-ptbr`, teste em "Teoria do quê?"** (cap. 2, linhas 3-112),
 fora do Projeto B formal:
