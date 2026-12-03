@@ -60,6 +60,21 @@ Semana 5 — ver `specs/2026-08-30_capitulo_geografica_5_import/plan.md` e
 - [~] **Semana 7 (13–19/10/2026)** — Escrita do texto (concluída em 30/08, pendente resolver as 2 lacunas de citação).
 - [ ] **Semana 8 (20–26/10/2026)** — Revisão de texto e citações (entrega 30/10) — ciclo iterativo ainda não começou.
 
+### Capítulo 2 (Teoria) — itens da revisão em andamento (registrado em 03/12/2026)
+
+Prazo original (30/11) vencido; o trabalho segue na branch `2026-10-11_capitulo_02_teoria`.
+Linhas no estado do commit `6c09b7f`. Contagens: `\todouser` / notas de IA (`\aiflag`, `\todoaiflag`) / "(fonte)" / `\cite*`.
+
+- [~] **2.1 "Teoria do quê?" (l. 3-40)** — revisão `revisao-academica-ptbr` encerrada (49 mudanças aceitas), mas o autor reescreveu trechos em 03/12. Restam 13 `\todouser` e 8 "(fonte)" (Collins, Hall 1980/1981, Fuchs, Kuhn, teoria substantiva). Próximo: localizar as fontes (`busca-bibliografica-zotero`) e converter as citações digitadas como texto em `\citep`/`\citet`.
+- [ ] **2.2 "Os aportes da sociologia econômica" + "Redes, Campos e Instituições" (l. 41-99)** — 19 `\todouser`, 42 "(fonte)", nenhum `\cite*`. Notas novas do autor (Bourdieu × Granovetter × Polanyi; Zelizer; recepção no Brasil). Próximo: o autor escreve as notas; depois as citações viram `\cite*` (caso de teste do item 8 de `academic-writing-skills`); depois `revisao-academica-ptbr`.
+- [ ] **2.3 "Os objetos onde esse enraizamento se desenvolve" (l. 100-198)** — 3 `\todouser`, 27 notas de IA, 21 `\cite*`. Marcas em caixa-alta do autor ainda abertas (lista em `specs/2026-10-11_capitulo_02_teoria/handoff_2026-11-28.md`). Próximo: o autor confirma que a reorganização terminou → marcas viram prosa ou `\todouser` → `detectar-esboco` → `revisao-academica-ptbr`.
+- [ ] **2.4 "Contraponto" + "Institucionalismo(s)" (l. 199-311)** — 23 notas de IA, 7 "(fonte)". Próximo: o autor resolve as notas; depois `revisao-academica-ptbr`.
+- [ ] **2.5 "Desindustrialização no Mundo" (l. 312-1120)** — prosa completa, cerca de 212 `\cite*`, 4 notas de IA. Próximo: `revisao-academica-ptbr` por subseção; checagem de citações quando o item 9 de `academic-writing-skills` existir.
+- [ ] **2.6 "Desindustrialização no Brasil" (l. 1121-1654)** — 38 notas de IA, a maioria referências sem entrada em `references.bib`. Depende do item 8 de `academic-writing-skills` (resolução contra o Zotero e `entradas-novas.bib`).
+- [ ] **2.7 Compilação** — completar `year` nas 7 entradas listadas em `handoff_2026-11-28.md`.
+
+Ordem proposta: 2.3 → 2.4 → 2.2 → 2.1 (escrita do autor e revisão de prosa), em paralelo ao item 8 nas skills; 2.6 e 2.5 depois do item 8.
+
 ### Revisão de texto e citações — Introdução → Teoria → Metodologia → Conclusão
 
 Escrita já concluída para estes capítulos (ver `specs/status_capitulos.md`); resta apenas a etapa de revisão de texto e citações.
